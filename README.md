@@ -5,10 +5,10 @@
 </picture>
 
 <p align="center">
-  <a href="https://oscartaza.me/">Portfolio ↗</a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/oscartaza/">LinkedIn ↗</a> &nbsp;·&nbsp;
-  <a href="https://github.com/OscarLTC?tab=repositories">Repositories</a> &nbsp;·&nbsp;
-  <a href="https://github.com/OscarLTC#js-contribution-activity">Activity</a>
+  <a href="https://oscartaza.me/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nav/portfolio-dark.svg"><img src="./assets/nav/portfolio-light.svg" alt="Portfolio" height="36"></picture></a> &nbsp;
+  <a href="https://www.linkedin.com/in/oscartaza/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nav/linkedin-dark.svg"><img src="./assets/nav/linkedin-light.svg" alt="LinkedIn" height="36"></picture></a> &nbsp;
+  <a href="https://github.com/OscarLTC?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nav/repositories-dark.svg"><img src="./assets/nav/repositories-light.svg" alt="Repositories" height="36"></picture></a> &nbsp;
+  <a href="https://github.com/OscarLTC#js-contribution-activity"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nav/activity-dark.svg"><img src="./assets/nav/activity-light.svg" alt="Activity" height="36"></picture></a>
 </p>
 
 ## 01 / About
@@ -74,4 +74,4 @@ Current learning interests: frontend architecture, distributed systems, caching 
 
 ---
 
-<p align="center"><sub>Always building. Always learning.</sub></p>
+<p align="center"><strong>DESIGN · CODE · ARCHITECTURE</strong><br><sub>Always building. Always learning. — OscarLTC</sub></p>
