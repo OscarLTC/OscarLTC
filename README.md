@@ -1,8 +1,49 @@
-<h1>Hey 👋, I'm Oscar</h1>
-<div>
-   <img  height="180em" src="https://github-readme-stats.vercel.app/api?username=oscarltc&hide=issues&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img align="right" height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=oscarltc&layout=compact&langs_count=16&theme=tokyonight"/>
-</div>
-<br>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
+  <img width="100%" src="./assets/banner-light.svg" alt="Oscar Taza — Frontend-focused Full Stack Engineer. Building interfaces. Exploring systems.">
+</picture>
 
-![Snake animation](https://github.com/LuigiGF/LuigiGF/blob/output/github-contribution-grid-snake.svg)
+[Repositories](https://github.com/OscarLTC?tab=repositories) · [GitHub activity](https://github.com/OscarLTC#js-contribution-activity)
+
+## 01 / About
+
+I'm a full stack engineer from Lima, Peru, with a strong frontend focus. I build maintainable web applications, reusable UI components and reliable integrations, with an emphasis on developer experience and product usability.
+
+I'm currently deepening my understanding of system design, architecture and the trade-offs behind scalable software.
+
+## 02 / Engineering toolbox
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/toolbox-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/toolbox-light.svg">
+  <img width="100%" src="./assets/toolbox-light.svg" alt="Frontend: React, TypeScript, Next.js, Vue, Angular, Vite. UI and state: Tailwind CSS, shadcn/ui, Zustand, TanStack Query, React Hook Form, Zod. Backend: Java, Spring Boot, NestJS, Python, Django REST, Laravel. Infrastructure: PostgreSQL, MySQL, Redis, Docker, Azure.">
+</picture>
+
+## 03 / Selected work
+
+### [Lyric Lane ↗](https://github.com/OscarLTC/lyrics-learn)
+
+An interactive English dictation game with timed lyrics, local audio transcription, YouTube practice and adjustable difficulty.
+
+`JavaScript` · `Python` · `Whisper` · `SQLite` · `Docker`
+
+[Explore more repositories →](https://github.com/OscarLTC?tab=repositories)
+
+## 04 / Exploring system design
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/system-design-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/system-design-light.svg">
+  <img width="100%" src="./assets/system-design-light.svg" alt="Illustrative architecture study: client, frontend, API, service, cache and data storage.">
+</picture>
+
+Current learning interests: frontend architecture, distributed systems, caching strategies, scalability, reliability and architectural trade-offs.
+
+## 05 / GitHub activity
+
+[View contribution activity →](https://github.com/OscarLTC#js-contribution-activity)
+
+---
+
+<p align="center"><sub>Always building. Always learning.</sub></p>
