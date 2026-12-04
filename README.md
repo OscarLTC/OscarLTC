@@ -24,7 +24,14 @@ I'm currently deepening my understanding of system design, architecture and the 
 
 ### [Lyric Lane ↗](https://github.com/OscarLTC/lyrics-learn)
 
+**Hear it. Type it.**
+
 An interactive English dictation game with timed lyrics, local audio transcription, YouTube practice and adjustable difficulty.
+
+- Responsive practice interface with adaptive light and dark themes.
+- Local speech-to-text processing and editable timestamped lyrics.
+- Line-by-line playback, adjustable difficulty and immediate feedback.
+- SQLite-backed transcription cache and reviewed lyrics library.
 
 `JavaScript` · `Python` · `Whisper` · `SQLite` · `Docker`
 
