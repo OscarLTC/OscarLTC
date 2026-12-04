@@ -27,7 +27,7 @@ I'm currently deepening my understanding of system design, architecture and the 
 
 ## 03 / Selected work
 
-### [Lyric Lane ↗](https://github.com/OscarLTC/lyrics-learn)
+### [Lyric Lane](https://github.com/OscarLTC/lyrics-learn)
 
 <a href="https://github.com/OscarLTC/lyrics-learn">
   <picture>
@@ -68,7 +68,7 @@ Current learning interests: frontend architecture, distributed systems, caching 
   <img width="100%" src="./assets/activity-light.svg" alt="Public GitHub repository statistics and primary languages by repository count">
 </picture>
 
-<sub>Public repositories only. Language distribution is based on primary languages of non-fork repositories, not lines of code. Refreshed daily after the workflow is enabled on the default branch.</sub>
+<sub>Repository metrics use public repositories only. Language distribution counts primary languages of non-fork repositories, not lines of code. The contribution calendar reflects GitHub API visibility. Scheduled daily refresh.</sub>
 
 [View contribution activity →](https://github.com/OscarLTC#js-contribution-activity)
 
