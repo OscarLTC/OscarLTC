@@ -24,6 +24,14 @@ I'm currently deepening my understanding of system design, architecture and the 
 
 ### [Lyric Lane ↗](https://github.com/OscarLTC/lyrics-learn)
 
+<a href="https://github.com/OscarLTC/lyrics-learn">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/lyric-lane-dark.webp">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/projects/lyric-lane-light.webp">
+    <img width="100%" src="./assets/projects/lyric-lane-light.webp" alt="Lyric Lane — desktop and mobile product showcase">
+  </picture>
+</a>
+
 **Hear it. Type it.**
 
 An interactive English dictation game with timed lyrics, local audio transcription, YouTube practice and adjustable difficulty.
