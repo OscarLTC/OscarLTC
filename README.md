@@ -4,7 +4,12 @@
   <img width="100%" src="./assets/banner-light.svg" alt="Oscar Taza — Frontend-focused Full Stack Engineer. Building interfaces. Exploring systems.">
 </picture>
 
-[Repositories](https://github.com/OscarLTC?tab=repositories) · [GitHub activity](https://github.com/OscarLTC#js-contribution-activity)
+<p align="center">
+  <a href="https://oscartaza.me/">Portfolio ↗</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/oscartaza/">LinkedIn ↗</a> &nbsp;·&nbsp;
+  <a href="https://github.com/OscarLTC?tab=repositories">Repositories</a> &nbsp;·&nbsp;
+  <a href="https://github.com/OscarLTC#js-contribution-activity">Activity</a>
+</p>
 
 ## 01 / About
 
