@@ -57,6 +57,14 @@ Current learning interests: frontend architecture, distributed systems, caching 
 
 ## 05 / GitHub activity
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/activity-light.svg">
+  <img width="100%" src="./assets/activity-light.svg" alt="Public GitHub repository statistics and primary languages by repository count">
+</picture>
+
+<sub>Public repositories only. Language distribution is based on primary languages of non-fork repositories, not lines of code. Refreshed daily after the workflow is enabled on the default branch.</sub>
+
 [View contribution activity →](https://github.com/OscarLTC#js-contribution-activity)
 
 ---
