@@ -48,6 +48,37 @@ An interactive English dictation game with timed lyrics, local audio transcripti
 
 `JavaScript` · `Python` · `Whisper` · `SQLite` · `Docker`
 
+[Source code](https://github.com/OscarLTC/lyrics-learn) · [User guide](https://github.com/OscarLTC/lyrics-learn/blob/master/docs/GUIDE.md) · MIT License
+
+### More projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/OscarLTC/address-service">Address Intelligence Service</a></h4>
+      <p>Normalizes and geolocates Peruvian addresses. Deterministic normalizer, OpenStreetMap data, a PostGIS resolver and a golden dataset that gates accuracy at 95%.</p>
+      <p><code>Go</code> · <code>PostGIS</code> · <code>OpenStreetMap</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/OscarLTC/pos-anita">POS Anita</a></h4>
+      <p>A mobile point of sale built for a family-run store, replacing the notebook and mental math. Every push ships a new Android build.</p>
+      <p><code>React Native</code> · <code>Expo</code> · <code>EAS Build</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/OscarLTC/split-app">Split App</a></h4>
+      <p>Split a restaurant bill and collect each share through a link or QR code, with payment progress updating in real time. <a href="https://split-app-gules-six.vercel.app">Live demo →</a></p>
+      <p><code>React</code> · <code>Vite</code> · <code>Supabase Realtime</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/OscarLTC/stream-safe-env">Stream Safe Env</a></h4>
+      <p>A VS Code extension that masks <code>.env</code> values with one click, so secrets stay hidden while you stream or record your screen.</p>
+      <p><code>TypeScript</code> · <code>VS Code API</code></p>
+    </td>
+  </tr>
+</table>
+
 [Explore more repositories →](https://github.com/OscarLTC?tab=repositories)
 
 ## 04 / Exploring system design
@@ -74,4 +105,4 @@ Current learning interests: frontend architecture, distributed systems, caching 
 
 ---
 
-<p align="center"><strong>DESIGN · CODE · ARCHITECTURE</strong><br><sub>Always building. Always learning. — OscarLTC</sub></p>
+<p align="center"><strong>DESIGN · CODE · ARCHITECTURE</strong><br><sub>Always building. Always learning. · <a href="https://oscartaza.me/">oscartaza.me</a></sub></p>
